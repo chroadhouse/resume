@@ -1,190 +1,464 @@
 <!DOCTYPE html>
-<html>
-
+<html lang="en">
 <head>
-    <title>Charlie Roadhouse</title>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="stylesheet" href="assests/css/style.css">
-    <link rel='stylesheet' href='https://fonts.googleapis.com/css?family=Roboto'>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    <style>
-        html,
-        body,
-        h1,
-        h2,
-        h3,
-        h4,
-        h5,
-        h6 {
-            font-family: "Roboto", sans-serif
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Charlie Roadhouse</title>
+  <meta name="description" content="PhD Researcher in Deep Learning and NLP for Fact Checking at Manchester Metropolitan University">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="assests/css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
+<body>
 
-<body class="w3-light-grey">
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#about" class="nav-brand">Charlie Roadhouse</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#teaching">Teaching</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
 
-    <!-- Page Container -->
-    <div class="w3-content w3-margin-top" style="max-width:1400px;">
+  <!-- About / Hero -->
+  <section id="about" class="section section-about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-photo-wrap">
+          <img src="assests/img/face.png" alt="Charlie Roadhouse" class="about-photo">
+        </div>
+        <div class="about-content">
+          <p class="about-label">PhD Researcher &amp; Software Developer</p>
+          <h1 class="about-name">Charlie Roadhouse</h1>
+          <p class="about-location"><i class="fa-solid fa-location-dot"></i> Manchester, UK</p>
+          <p class="about-bio">
+            I'm a PhD researcher at Manchester Metropolitan University investigating how deep learning and
+            natural language processing can improve automated fact-checking pipelines. Alongside my research,
+            I teach programming, web development, and mobile applications to undergraduate students, and
+            create educational resources for data science and Python courses.
+          </p>
+          <div class="about-links">
+            <a href="mailto:ch.roadhouse@gmail.com" class="link-chip">
+              <i class="fa-solid fa-envelope"></i> Email
+            </a>
+            <a href="https://www.linkedin.com/in/charlie-roadhouse-887731193/" class="link-chip">
+              <i class="fa-brands fa-linkedin"></i> LinkedIn
+            </a>
+            <a href="https://github.com/chroadhouse" class="link-chip">
+              <i class="fa-brands fa-github"></i> GitHub
+            </a>
+            <a href="https://medium.com/@ch.roadhouse" class="link-chip">
+              <i class="fa-brands fa-medium"></i> Medium
+            </a>
+            <a href="https://scholar.google.co.uk/citations?user=TCNfJ_YAAAAJ&hl=en" class="link-chip">
+              <i class="fa-solid fa-graduation-cap"></i> Google Scholar
+            </a>
+            <a href="cv.pdf" download class="link-chip link-chip-accent">
+              <i class="fa-solid fa-download"></i> Download CV
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-        <!-- The Grid -->
-        <div class="w3-row-padding">
+  <!-- Research -->
+  <section id="research" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Research</h2>
+      <p class="section-sub">My research focuses on leveraging AI to tackle misinformation and improve fact-checking at scale.</p>
 
-            <!-- Left Column -->
-            <div class="w3-third">
+      <div class="card research-focus">
+        <div class="card-body">
+          <h3>Deep Learning &amp; NLP for Automated Fact Checking</h3>
+          <p class="text-muted">PhD Research · Manchester Metropolitan University · 2023–Present</p>
+          <p>
+            Investigating novel methods to leverage AI technologies — including transformer-based deep learning
+            architectures and natural language processing — to improve the current fact-checking pipeline.
+            Research spans claim detection, evidence retrieval, and veracity prediction.
+          </p>
+          <div class="tag-row">
+            <span class="tag">Deep Learning</span>
+            <span class="tag">NLP</span>
+            <span class="tag">Fact Checking</span>
+            <span class="tag">Transformers</span>
+            <span class="tag">Misinformation</span>
+          </div>
+        </div>
+      </div>
 
-                <div class="w3-white w3-text-grey w3-card-4">
-                    <div class="w3-display-container">
-                        <img src="assests/img/face.png" style="width:100%" alt="Avatar">
-                        <div class="w3-display-bottomleft w3-container w3-text-black">
+      <h3 class="subsection-title">Publications &amp; Writing</h3>
+      <div class="pub-list">
 
-                        </div>
-                    </div>
-                    <div class="w3-container">
-                        <h2>Charlie Roadhouse</h2>
-                        <p><i class="fa fa-briefcase fa-fw w3-margin-right w3-large w3-text-teal"></i>PhD Student and Software Developer</p>
-                        <p><i class="fa fa-home fa-fw w3-margin-right w3-large w3-text-teal"></i>Manchester, UK</p>
-                        <p><i
-                                class="fa fa-envelope fa-fw w3-margin-right w3-large w3-text-teal"></i>ch.roadhouse@gmail.com
-                        </p>
-                        <p><a href="https://www.linkedin.com/in/charlie-roadhouse-887731193/"><i
-                                    class="fa fa-linkedin fa-fw w3-margin-right w3-large w3-text-teal"></i>LinkedIn</p>
-                        </a>
-                        <p><a href="https://github.com/chroadhouse"><i
-                                    class="fa fa-github fa-fw w3-margin-right w3-large w3-text-teal"></i>Github</p></a>
-                        <p><a href="https://medium.com/@ch.roadhouse"><i
-                                    class="fa fa-medium fa-fw w3-margin-right w3-large w3-text-teal"></i>Medium</p></a>
-                        <hr>
-
-                        <p class="w3-large"><b><i
-                                    class="fa fa-asterisk fa-fw w3-margin-right w3-text-teal"></i>Skills</b></p>
-                        <p>Python</p>
-                        <div class="w3-light-grey w3-round-xlarge w3-small">
-                            <div class="w3-container w3-center w3-round-xlarge w3-teal" style="width:90%">90%</div>
-                        </div>
-                        <p>Jupiter Notebooks</p>
-                        <div class="w3-light-grey w3-round-xlarge w3-small">
-                            <div class="w3-container w3-center w3-round-xlarge w3-teal" style="width:80%">
-                                <div class="w3-center w3-text-white">80%</div>
-                            </div>
-                        </div>
-                        <p>Java</p>
-                        <div class="w3-light-grey w3-round-xlarge w3-small">
-                            <div class="w3-container w3-center w3-round-xlarge w3-teal" style="width:75%">75%</div>
-                        </div>
-                        <p>Machine Learning</p>
-                        <div class="w3-light-grey w3-round-xlarge w3-small">
-                            <div class="w3-container w3-center w3-round-xlarge w3-teal" style="width:80%">80%</div>
-                        </div>
-                        <p>Deep Learning</p>
-                        <div class="w3-light-grey w3-round-xlarge w3-small" style="width: 75%;">
-                            <div class="w3-container w3-center w3-round-xlarge w3-teal">75%</div>
-                        </div>
-                        <br>
-
-                        <!-- Some momre code going to go here about a portfolio -->
-                        <p class="w3-large w3-text-theme"><b><i
-                                    class="fa fa-globe fa-fw w3-margin-right w3-text-teal"></i>Portfolio</b></p>
-
-                        <br>
-                    </div>
-                </div><br>
-
-                <!-- End Left Column -->
+        <div class="card pub-item">
+          <div class="card-body">
+            <p class="pub-venue">ACL 2025 · Findings</p>
+            <h3 class="pub-title">Exploring Supervised Approaches to the Detection of Anthropomorphic Language in the Reporting of NLP Venues</h3>
+            <p class="pub-authors">M. Shardlow, A. Williams, <strong>C. Roadhouse</strong>, F. Ventirozos, P. Przybyła</p>
+            <div class="pub-links">
+              <a href="https://scholar.google.co.uk/citations?user=TCNfJ_YAAAAJ&hl=en" class="pub-link">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i> View
+              </a>
             </div>
-
-            <!-- Right Column -->
-            <div class="w3-twothird">
-
-                <div class="w3-container w3-card w3-white w3-margin-bottom">
-                    <h2 class="w3-text-grey w3-padding-16"><i
-                            class="fa fa-suitcase fa-fw w3-margin-right w3-xxlarge w3-text-teal"></i>Work Experience
-                    </h2>
-                    <div class="w3-container">
-                        <h5 class="w3-opacity"><b>Teaching Assistant / MMU</b></h5>
-                        <h6 class="w3-text-teal"><i class="fa fa-calendar fa-fw w3-margin-right"></i>Sep 2023 -
-                            <span class="w3-tag w3-teal w3-round">Current</span>
-                        </h6>
-                        <p>Helping students learn to program in java, create web application using node.js and help studetns create mobile applications using MOAB. In this role I walk around classes to helping them deug their code and answer any questions they have. This role also inlcudes helping to mark java based coursework</p>
-                        <hr>
-                    </div>
-                    <div class="w3-container">
-                        <h5 class="w3-opacity"><b>Research assistant / MMU</b></h5>
-                        <h6 class="w3-text-teal"><i class="fa fa-calendar fa-fw w3-margin-right"></i>Feb 2023 - Sep 2023</h6>
-                        <p>Using python to web scrape, text analysis and run machine learning algorithms on surveyed
-                            data from peers about software engineering in higher education.</p>
-                        <p>Also includes writing protocol document for the case survey and then helping to assist in writing the journal paper itself</p>
-                        <hr>
-                    </div>
-                    <div class="w3-container">
-                        <h5 class="w3-opacity"><b>Programmer / MMU RISE</b></h5>
-                        <h6 class="w3-text-teal"><i class="fa fa-calendar fa-fw w3-margin-right"></i>Oct 2022 - June - 2023
-                        </h6>
-                        <p>Creating educational resources for MMU Rise's <em>how to be a data scientist course</em>
-                            using Jupiter notebooks, pandas, numpy and matplotlib to show students how to do basic data
-                            analysis in python. Was also on camera to provide walkthroughs for the course as well as
-                            offer in person support.
-                        </p>
-                        <p>Also entails creating resoruces for teaching students to learn python through creating text-based adventure games. This included helping programme the resoruces, presenting these resoruces in class and being a judge for the gamejam at the end </p>
-                        <hr>
-                    </div>
-                    <div class="w3-container">
-                        <h5 class="w3-opacity"><b>Peer Assisted Learner / MMU</b></h5>
-                        <h6 class="w3-text-teal"><i class="fa fa-calendar fa-fw w3-margin-right"></i>Sep 2020 - Jun 2022
-                        </h6>
-                        <p>Help facillitate learning for first year computer science students, encouring conversations
-                            and showing coding tutorials to students. </p><br>
-                    </div>
-                </div>
-
-                <div class="w3-container w3-card w3-white">
-                    <h2 class="w3-text-grey w3-padding-16"><i
-                            class="fa fa-certificate fa-fw w3-margin-right w3-xxlarge w3-text-teal"></i>Education</h2>
-                            <div class="w3-container">
-                                <h5 class="w3-opacity"><b>PhD in using Deep Learning and Natural language processing for Fact Checking / MMU</b></h5>
-                                <h6 class="w3-text-teal"><i class="fa fa-calendar fa-fw w3-margin-right"></i>Sep 2023 - <span class="w3-tag w3-teal w3-round">Current</span>
-                                </h6>
-                                <p>Look at different new methods on how we can leverage AI technologies such as Deep Learning and Natual Language Processing to improve the current fact checking pipeline.</p>
-                                <hr>
-                            </div>
-                    <div class="w3-container">
-                        <h5 class="w3-opacity"><b>MSc in Artificial Intelligence and Data Science / MMU</b></h5>
-                        <h6 class="w3-text-teal"><i class="fa fa-calendar fa-fw w3-margin-right"></i>Sep 2022 - Sep 2023
-                        </h6>
-                        <p>
-                            Machine learning (supervised and unsupervised) in pyton, principles of AI, algorithms and data structures, expert systems in prolog, ethics of AI, mathematics.
-                        </p>
-                        <p>Thesis Topic: Creating a Deep learning model to detect and rank emotions within text</p>
-                        <hr>
-                    </div>
-                    <div class="w3-container">
-                        <h5 class="w3-opacity"><b>BSc (Honors) Computer Science / MMU</b></h5>
-                        <h6 class="w3-text-teal"><i class="fa fa-calendar fa-fw w3-margin-right"></i>Sep 2019 - Jun 2022
-                        </h6>
-                        <p>Object Orinetated programming in java, Web debelopment, algorithms and data strutures, mobile development, source control, intro to artifical intelligence, compilers and programming principles.</p>
-                        <p>Final Year Topic: Using a Reinforcement learning algorthim to play the game of checkers</p>
-                        <hr>
-                    </div>
-                </div>
-
-                <!-- End Right Column -->
-            </div>
-
-            <!-- End Grid -->
+          </div>
         </div>
 
-        <!-- End Page Container -->
+        <div class="card pub-item">
+          <div class="card-body">
+            <p class="pub-venue">Workshop on Observations of Misunderstood AI · 2025</p>
+            <h3 class="pub-title">Learn, Achieve, Predict, Propose, Forget, Suffer: Analysing and Classifying Anthropomorphisms of LLMs</h3>
+            <p class="pub-authors">M. Shardlow, A. Williams, <strong>C. Roadhouse</strong>, F. K. Ventirozos, P. Przybyła</p>
+            <div class="pub-links">
+              <a href="https://scholar.google.co.uk/citations?user=TCNfJ_YAAAAJ&hl=en" class="pub-link">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i> View
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="card pub-item">
+          <div class="card-body">
+            <p class="pub-venue">CLEF 2024 Working Notes · CheckThat! Lab</p>
+            <h3 class="pub-title">MMU NLP at CheckThat! 2024: Homoglyphs are Adversarial Attacks</h3>
+            <p class="pub-authors"><strong>C. Roadhouse</strong>, M. Shardlow, A. Williams</p>
+            <div class="pub-links">
+              <a href="https://ceur-ws.org/Vol-3740/paper-53.pdf" class="pub-link">
+                <i class="fa-solid fa-file-pdf"></i> PDF
+              </a>
+              <a href="https://scholar.google.co.uk/citations?user=TCNfJ_YAAAAJ&hl=en" class="pub-link">
+                <i class="fa-solid fa-graduation-cap"></i> Scholar
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
     </div>
+  </section>
 
-    <footer class="w3-container w3-teal w3-center w3-margin-top">
-        <p>Find me on social media.</p>
-        <i class="fa fa-github w3-hover-opacity"></i>
-        <i class="fa fa-instagram w3-hover-opacity"></i>
-        <i class="fa fa-twitter w3-hover-opacity"></i>
-        <i class="fa fa-linkedin w3-hover-opacity"></i>
+  <!-- Teaching -->
+  <section id="teaching" class="section">
+    <div class="container">
+      <h2 class="section-title">Teaching</h2>
+      <p class="section-sub">
+        I'm passionate about computing education, with experience spanning peer learning, course creation,
+        research assistance, and formal teaching across multiple undergraduate modules.
+      </p>
 
-    </footer>
+      <div class="teaching-grid">
+
+        <div class="card teaching-card">
+          <div class="card-header">
+            <div>
+              <h3>Teaching Assistant</h3>
+              <p class="text-muted">Manchester Metropolitan University</p>
+            </div>
+            <span class="badge badge-current">Current</span>
+          </div>
+          <div class="card-body">
+            <p class="date"><i class="fa-regular fa-calendar"></i> September 2023 – Present</p>
+            <p>Supporting undergraduate students across three modules with lab sessions, debugging, and coursework marking:</p>
+            <ul>
+              <li><strong>Object-Oriented Programming (Java)</strong> — hands-on lab support, code debugging, and marking coursework</li>
+              <li><strong>Web Application Development (Node.js)</strong> — guiding students through full-stack web projects</li>
+              <li><strong>Mobile Application Development (MOAB)</strong> — in-class lab support for mobile development</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card teaching-card">
+          <div class="card-header">
+            <div>
+              <h3>Programmer &amp; Course Creator</h3>
+              <p class="text-muted">MMU RISE</p>
+            </div>
+          </div>
+          <div class="card-body">
+            <p class="date"><i class="fa-regular fa-calendar"></i> October 2022 – June 2023</p>
+            <p>Created educational content for two MMU RISE programmes aimed at widening participation in computing:</p>
+            <ul>
+              <li>
+                <strong>How to Be a Data Scientist</strong> — built interactive Jupyter Notebook materials using
+                pandas, NumPy, and Matplotlib; delivered on-camera walkthroughs and in-person student support
+              </li>
+              <li>
+                <strong>Python Through Text Adventures</strong> — developed course resources, delivered in-class
+                sessions teaching Python through game development, and judged the end-of-programme game jam
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card teaching-card">
+          <div class="card-header">
+            <div>
+              <h3>Research Assistant</h3>
+              <p class="text-muted">Manchester Metropolitan University</p>
+            </div>
+          </div>
+          <div class="card-body">
+            <p class="date"><i class="fa-regular fa-calendar"></i> February 2023 – September 2023</p>
+            <p>Contributed to academic research into software engineering education in higher education:</p>
+            <ul>
+              <li>Web scraping and text analysis using Python to process survey data from peers</li>
+              <li>Applied machine learning algorithms to identify themes and patterns in the data</li>
+              <li>Co-authored the study protocol and contributed to the resulting journal paper</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card teaching-card">
+          <div class="card-header">
+            <div>
+              <h3>Peer Assisted Learner</h3>
+              <p class="text-muted">Manchester Metropolitan University</p>
+            </div>
+          </div>
+          <div class="card-body">
+            <p class="date"><i class="fa-regular fa-calendar"></i> September 2020 – June 2022</p>
+            <p>
+              Facilitated peer learning sessions for first-year Computer Science students — running discussions,
+              delivering coding tutorials, and providing one-to-one support to help students build confidence
+              with programming fundamentals.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Projects</h2>
+      <p class="section-sub">Research and personal projects spanning AI, NLP, and software development.</p>
+
+      <div class="projects-grid">
+
+        <div class="card project-card">
+          <div class="card-body">
+            <div class="project-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+            <h3>Automated Fact Checking Pipeline</h3>
+            <p>PhD research project exploring transformer-based methods for claim verification, evidence retrieval, and veracity prediction.</p>
+            <div class="tag-row">
+              <span class="tag">Python</span>
+              <span class="tag">Transformers</span>
+              <span class="tag">NLP</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card project-card">
+          <div class="card-body">
+            <div class="project-icon"><i class="fa-solid fa-brain"></i></div>
+            <h3>Emotion Detection in Text</h3>
+            <p>MSc thesis — a deep learning model to detect and rank multiple emotions within text sequences.</p>
+            <div class="tag-row">
+              <span class="tag">PyTorch</span>
+              <span class="tag">NLP</span>
+              <span class="tag">Deep Learning</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card project-card">
+          <div class="card-body">
+            <div class="project-icon"><i class="fa-solid fa-chess-board"></i></div>
+            <h3>Reinforcement Learning Checkers</h3>
+            <p>BSc final year project — training a reinforcement learning agent to play the game of checkers from scratch.</p>
+            <div class="tag-row">
+              <span class="tag">Python</span>
+              <span class="tag">Reinforcement Learning</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card project-card">
+          <div class="card-body">
+            <div class="project-icon"><i class="fa-solid fa-chart-bar"></i></div>
+            <h3>Data Science Course Materials</h3>
+            <p>Interactive Jupyter Notebook curricula for the MMU RISE "How to Be a Data Scientist" programme.</p>
+            <div class="tag-row">
+              <span class="tag">Jupyter</span>
+              <span class="tag">pandas</span>
+              <span class="tag">Matplotlib</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <p class="projects-more">
+        More on <a href="https://github.com/chroadhouse">GitHub <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+      </p>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section id="education" class="section">
+    <div class="container">
+      <h2 class="section-title">Education</h2>
+
+      <div class="timeline">
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="card">
+            <div class="card-body">
+              <div class="timeline-header">
+                <div>
+                  <h3>PhD — Deep Learning and NLP for Fact Checking</h3>
+                  <p class="text-muted">Manchester Metropolitan University</p>
+                </div>
+                <span class="badge badge-current">Current</span>
+              </div>
+              <p class="date"><i class="fa-regular fa-calendar"></i> September 2023 – Present</p>
+              <p>
+                Investigating new methods to leverage AI technologies — including deep learning and NLP —
+                to improve the automated fact-checking pipeline.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="card">
+            <div class="card-body">
+              <h3>MSc — Artificial Intelligence and Data Science</h3>
+              <p class="text-muted">Manchester Metropolitan University</p>
+              <p class="date"><i class="fa-regular fa-calendar"></i> September 2022 – September 2023</p>
+              <p>
+                Supervised and unsupervised machine learning, principles of AI, algorithms and data structures,
+                expert systems (Prolog), AI ethics, mathematics.
+              </p>
+              <p><strong>Thesis:</strong> Creating a deep learning model to detect and rank emotions within text.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="card">
+            <div class="card-body">
+              <h3>BSc (Hons) — Computer Science</h3>
+              <p class="text-muted">Manchester Metropolitan University</p>
+              <p class="date"><i class="fa-regular fa-calendar"></i> September 2019 – June 2022</p>
+              <p>
+                Object-oriented programming (Java), web development, algorithms and data structures,
+                mobile development, source control, introduction to AI, compilers and programming principles.
+              </p>
+              <p><strong>Final Year Project:</strong> Using a reinforcement learning algorithm to play the game of checkers.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Skills</h2>
+
+      <div class="skills-grid">
+        <div class="skill-group">
+          <p class="skill-group-title">Languages</p>
+          <div class="tag-row">
+            <span class="tag tag-lg">Python</span>
+            <span class="tag tag-lg">Java</span>
+            <span class="tag tag-lg">JavaScript</span>
+            <span class="tag tag-lg">Prolog</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <p class="skill-group-title">ML &amp; AI</p>
+          <div class="tag-row">
+            <span class="tag tag-lg">PyTorch</span>
+            <span class="tag tag-lg">Transformers</span>
+            <span class="tag tag-lg">scikit-learn</span>
+            <span class="tag tag-lg">Deep Learning</span>
+            <span class="tag tag-lg">NLP</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <p class="skill-group-title">Tools &amp; Libraries</p>
+          <div class="tag-row">
+            <span class="tag tag-lg">Jupyter</span>
+            <span class="tag tag-lg">pandas</span>
+            <span class="tag tag-lg">NumPy</span>
+            <span class="tag tag-lg">Matplotlib</span>
+            <span class="tag tag-lg">Node.js</span>
+            <span class="tag tag-lg">Git</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer / Contact -->
+  <footer id="contact" class="footer">
+    <div class="container">
+      <h2 class="footer-title">Get in Touch</h2>
+      <p class="footer-sub">Open to collaborations, research discussions, or just a chat.</p>
+      <a href="mailto:ch.roadhouse@gmail.com" class="btn-primary">
+        <i class="fa-solid fa-envelope"></i> ch.roadhouse@gmail.com
+      </a>
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/charlie-roadhouse-887731193/" aria-label="LinkedIn">
+          <i class="fa-brands fa-linkedin"></i>
+        </a>
+        <a href="https://github.com/chroadhouse" aria-label="GitHub">
+          <i class="fa-brands fa-github"></i>
+        </a>
+        <a href="https://medium.com/@ch.roadhouse" aria-label="Medium">
+          <i class="fa-brands fa-medium"></i>
+        </a>
+      </div>
+      <p class="footer-copy">&copy; 2025 Charlie Roadhouse</p>
+    </div>
+  </footer>
+
+  <script>
+    const nav = document.getElementById('nav');
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('nav-scrolled', window.scrollY > 20);
+    });
+
+    const toggle = document.getElementById('navToggle');
+    const links = document.getElementById('navLinks');
+    toggle.addEventListener('click', () => links.classList.toggle('open'));
+    links.querySelectorAll('a').forEach(a => {
+      a.addEventListener('click', () => links.classList.remove('open'));
+    });
+
+    const sections = document.querySelectorAll('section[id], footer[id]');
+    const navAnchors = document.querySelectorAll('.nav-links a');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          navAnchors.forEach(a => {
+            a.classList.toggle('active', a.getAttribute('href') === `#${entry.target.id}`);
+          });
+        }
+      });
+    }, { threshold: 0.3 });
+    sections.forEach(s => observer.observe(s));
+  </script>
 
 </body>
-
 </html>
